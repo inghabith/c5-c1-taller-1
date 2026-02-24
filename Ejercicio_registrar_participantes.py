@@ -26,3 +26,5 @@ for i in range (numero_personas):
         print("No cumple con todos los requisitos")
 
 print("Proceso finalizado")
+
+print("hola mundo")
